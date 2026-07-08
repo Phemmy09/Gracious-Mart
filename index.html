@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gracious Mart | Wholesale & Retail Store in Ido-Ekiti</title>
+    <meta name="description" content="Shop fresh cooking oils, provisions, dairy products, packaged foods, and household essentials at Gracious Mart, Ido-Ekiti. Wholesale & Retail at best prices.">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Contact Bar -->
+    <div class="header-top">
+        <div class="container">
+            <div class="header-top-info">
+                <a href="tel:+2348060346774"><i class="fa-solid fa-phone"></i> 08060346774</a>
+                <a href="mailto:graciouspj@yahoo.com"><i class="fa-solid fa-envelope"></i> graciouspj@yahoo.com</a>
+                <span><i class="fa-solid fa-location-dot"></i> Ido-Ekiti, Ekiti State</span>
+            </div>
+            <div>
+                <span><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00 AM - 7:00 PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="header-main" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">G</div>
+                <div class="logo-text">
+                    <h1>Gracious Mart</h1>
+                    <span>meeting your daily needs</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#shop">Shop Goods</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-shopping-basket"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-accent"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-tagline">meeting your daily needs</div>
+                <h2>Your Premium <span>Wholesale & Retail</span> Store in Ido-Ekiti</h2>
+                <p class="hero-description">
+                    Shop high-quality cooking vegetable oils, palm oils, everyday provisions, dairy products, pasta, household items, and more. Enjoy wholesale pricing on retail purchases!
+                </p>
+                <div class="hero-actions-btn">
+                    <a href="#shop" class="btn btn-primary"><i class="fa-solid fa-store"></i> Shop Catalog</a>
+                    <a href="#about" class="btn btn-secondary"><i class="fa-solid fa-circle-info"></i> About Our Mart</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="assets/hero_banner.png" alt="Gracious Mart Grocery Shelf" class="hero-image">
+                <div class="hero-image-overlay">
+                    <h4>Shop Directly Online</h4>
+                    <p>Add items to your cart & checkout directly to WhatsApp!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-boxes-packing"></i>
+                    </div>
+                    <h3>Wholesale & Retail</h3>
+                    <p>We supply both bulk buyers and daily household shoppers. Enjoy competitive pricing regardless of the quantity you buy.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+                    <h3>Order Direct to WhatsApp</h3>
+                    <p>No card payments needed. Compile your shopping list and send it directly to our store line in just one click.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3>Premium Provisions & Oils</h3>
+                    <p>Get double-refined cooking oils, healthy palm oils, and daily essentials from trusted brands like Mamador, Peak, Milo, and Golden Penny.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Shop Section -->
+    <section class="shop" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Product Catalog</h2>
+                <p>Browse our list of goods, search for items, or filter by category to find exactly what you need.</p>
+            </div>
+            
+            <!-- Controls (Search + Categories) -->
+            <div class="shop-controls">
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" class="search-input" id="search-bar" placeholder="Search for vegetable oil, spaghetti, milk, detergent...">
+                </div>
+                
+                <div class="categories-filter" id="category-filters">
+                    <button class="filter-btn active" data-category="all">All Goods</button>
+                    <button class="filter-btn" data-category="oils">Cooking Oils 🛢️</button>
+                    <button class="filter-btn" data-category="provisions">Provisions 🥛</button>
+                    <button class="filter-btn" data-category="packaged">Packaged Foods 🍝</button>
+                    <button class="filter-btn" data-category="household">Household 🧼</button>
+                </div>
+            </div>
+            
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-container">
+                <!-- Products will be generated dynamically here by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Contact Section -->
+    <section class="about-contact" id="about">
+        <div class="container">
+            <div class="about-contact-grid">
+                
+                <!-- About Info -->
+                <div class="about-card">
+                    <h3>Gracious Mart</h3>
+                    <p><strong>"meeting your daily needs"</strong></p>
+                    <p>
+                        Established in Ido-Ekiti, Gracious Mart has become a leading name in the retail and wholesale distribution of high-quality food items, cooking oils, and daily household provisions. 
+                    </p>
+                    <p>
+                        We take pride in stocking products from the most trusted global and local brands, ensuring our customers get standard nutritional values and effective cleaners. Visit us today to experience wholesale deals right in your neighbourhood.
+                    </p>
+                </div>
+                
+                <!-- Contact Details -->
+                <div class="about-card" id="contact">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to us directly or visit our physical store in Ido-Ekiti. We are ready to take your orders and inquiries.</p>
+                    
+                    <ul class="contact-info-list">
+                        <li class="contact-item-row">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-details">
+                                <h5>Call or WhatsApp Us</h5>
+                                <p><a href="tel:+2348060346774">08060346774</a></p>
+                            </div>
+                        </li>
+                        <li class="contact-item-row">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <h5>Email Address</h5>
+                                <p><a href="mailto:graciouspj@yahoo.com">graciouspj@yahoo.com</a></p>
+                            </div>
+                        </li>
+                        <li class="contact-item-row">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-details">
+                                <h5>Store Address</h5>
+                                <p>Along Federal Teaching Hospital, Ido-Ekiti, Ekiti State, Nigeria.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Simulated Vector Map -->
+                <div class="map-card">
+                    <div class="map-container">
+                        <div class="simulated-map">
+                            <!-- Background Grid -->
+                            <div style="position:absolute; width:100%; height:100%; background: radial-gradient(circle, #e2e8f0 10%, transparent 11%); background-size: 15px 15px; opacity: 0.5;"></div>
+                            
+                            <!-- Road Networks -->
+                            <div class="map-road road-h"></div>
+                            <div class="map-road road-v"></div>
+                            
+                            <!-- Hospital landmark representations -->
+                            <div style="position: absolute; top: 15%; left: 10%; width: 90px; height: 50px; background-color: #cbd5e1; border-radius: 4px; display:flex; align-items:center; justify-content:center; font-size:0.6rem; color:#64748b; font-weight:700; border: 1px dashed #94a3b8;">Ido Central</div>
+                             <div style="position: absolute; top: 65%; left: 55%; width: 120px; height: 60px; background-color: #e2e8f0; border-radius: 4px; display:flex; align-items:center; justify-content:center; font-size:0.6rem; color:#64748b; font-weight:700; border: 1px dashed #cbd5e1; text-align:center;">Federal Teaching Hospital<br>(Ido-Ekiti)</div>
+                            
+                            <!-- Pin -->
+                            <div class="map-pin">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#5b21b6" stroke="#ffffff" stroke-width="1.5"/>
+                                </svg>
+                                <div style="position: absolute; top:-25px; left:-35px; background:#1e1b4b; color:#ffffff; font-size:0.65rem; font-weight:700; padding:4px 8px; border-radius:4px; white-space:nowrap; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">Gracious Mart</div>
+                            </div>
+                        </div>
+                        <div class="map-overlay-text">
+                            <h4>Located in Ido-Ekiti</h4>
+                            <p>Conveniently located along the main road near the Federal Teaching Hospital.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Overlay & Slide Drawer -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3><i class="fa-solid fa-shopping-basket"></i> Your Cart</h3>
+                <button class="cart-close-btn" id="cart-close" aria-label="Close Cart">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div class="cart-items-list" id="cart-items-container">
+                <!-- Dynamically filled by app.js -->
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Subtotal:</span>
+                    <span class="cart-total-price" id="cart-subtotal">₦0.00</span>
+                </div>
+                <button class="checkout-btn" id="cart-checkout-btn">
+                    <i class="fa-solid fa-paper-plane"></i> Proceed to Order Form
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal Form -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Order Delivery Details</h3>
+                <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="cust-name">Full Name *</label>
+                        <input type="text" id="cust-name" class="form-input" placeholder="e.g. John Ojo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-phone">WhatsApp/Phone Number *</label>
+                        <input type="tel" id="cust-phone" class="form-input" placeholder="e.g. 08012345678" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-delivery">Order Option *</label>
+                        <select id="cust-delivery" class="form-select">
+                            <option value="pickup">Self-Pickup at Store (Ido-Ekiti)</option>
+                            <option value="delivery">Home/Hospital Area Delivery</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-address">Delivery Address / Notes</label>
+                        <input type="text" id="cust-address" class="form-input" placeholder="e.g. Staff Quarters, Near FETHI Gate (Leave blank if pickup)">
+                    </div>
+                    
+                    <div class="checkout-options">
+                        <button type="submit" class="checkout-submit-btn btn-whatsapp" id="submit-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                        </button>
+                        <button type="button" class="checkout-submit-btn btn-email" id="submit-email">
+                            <i class="fa-solid fa-envelope"></i> Order via Email
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="product-detail-modal">
+        <div class="modal-container">
+            <div class="modal-header" style="background-color: var(--primary);">
+                <h3 id="modal-product-title">Product Details</h3>
+                <button class="modal-close-btn" id="product-modal-close" aria-label="Close Modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-body" style="display:flex; flex-direction:column; gap:20px;">
+                <div id="modal-product-img" style="background-color: var(--primary-soft); height: 180px; border-radius: var(--radius-md); display:flex; align-items:center; justify-content:center; padding: 20px;">
+                    <!-- SVG Image will load here -->
+                </div>
+                <div>
+                    <span class="badge badge-accent" id="modal-product-category" style="margin-bottom:8px;">Category</span>
+                    <h3 id="modal-product-name" style="font-size:1.4rem; color:var(--text-dark); margin-bottom:4px;">Product Name</h3>
+                    <p id="modal-product-unit" style="font-size:0.85rem; color:var(--text-muted); margin-bottom:12px;">Unit Size</p>
+                    <p id="modal-product-desc" style="font-size:0.92rem; color:var(--text-muted); margin-bottom:18px; line-height:1.6;">Product full description details go here.</p>
+                    
+                    <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-color); padding-top:18px;">
+                        <div>
+                            <span style="font-size:0.8rem; color:var(--text-muted); display:block;">Price</span>
+                            <span id="modal-product-price" style="font-size:1.5rem; font-weight:800; color:var(--primary-dark);">₦0.00</span>
+                        </div>
+                        <button class="btn btn-primary" id="modal-add-to-cart" style="padding:10px 20px;">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <!-- Floating Button -->
+        <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Open chat with Grace">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="chatbot-notification" id="chatbot-badge"></span>
+        </button>
+        
+        <!-- Chat Window Box -->
+        <div class="chatbot-box">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar">G</div>
+                <div class="chatbot-header-info">
+                    <h4>Grace | Gracious Mart</h4>
+                    <div class="chatbot-status">
+                        <span class="chatbot-status-dot"></span>
+                        <span>Online (Replies Instantly)</span>
+                    </div>
+                </div>
+                <button class="chatbot-close-btn" id="chatbot-close" aria-label="Close Chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatbot-messages-container">
+                <!-- Bot messages and quick replies loaded here by app.js -->
+            </div>
+            
+            <div class="chatbot-input-container">
+                <input type="text" class="chatbot-text-input" id="chatbot-text-input" placeholder="Type a message or ask a question...">
+                <button class="chatbot-send-btn" id="chatbot-send-btn" aria-label="Send message to WhatsApp">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load JavaScript -->
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
